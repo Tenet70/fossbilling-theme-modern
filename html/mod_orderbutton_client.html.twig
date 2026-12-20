@@ -178,7 +178,7 @@
                                 </div>
                                 {% endif %}
                             {% endfor %}
-                            {{ mf.recaptcha }}
+                            {{ mf.recaptcha() }}
                             {% if settings.signup_tos == 'explicit' %}
                             <div class="form-check mb-1">
                                 <input class="form-check-input" type="checkbox" value="" id="flexCheckDefault" required>
